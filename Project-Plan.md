@@ -1,12 +1,12 @@
 # Project Plan
 This file show the steps for creating this project.
 
-## Back-End
-### Build Database
-- [ ] Database Structure
-### Ensure Backend structure
+- Synchronize Dev Environment
+- backend todo list
+  - Ensure Database
+  - Ensure Database Structure
+  - Ensure BackEnd Tech And Structure
+- Frontend todo list
 
-## Front-End
-### Ensure Frontend structure
 
-## Synchronizing Dev Environment
+
