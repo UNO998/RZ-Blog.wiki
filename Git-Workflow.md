@@ -1,0 +1,1 @@
+During the development process, we follow the git feature branch workflow model, theory can be found [here](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow). And if we are using GitKraken, you can check this [post](https://support.gitkraken.com/git-workflows-and-extensions/git-flow/) out.
